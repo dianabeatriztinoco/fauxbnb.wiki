@@ -14,7 +14,7 @@ PetBnb is a FauxAirBnbClone, Airbnb is a website for users and non-users to expl
 - Once clicked users/non-user will be directed to a page that renders all places available and a map of their location 
 - Spots will show the ratings, type of stay, brief description, and price/night 
 
-## 3. FauxBookings
+## 3. FauxReservations
 - User will be able to check availability and book fauxspot for designated check-in/check-out days. 
 - if they are an authorized user they will be navigated to enter further information, if not an authorized user they will be prompted to either login or sign up 
 
